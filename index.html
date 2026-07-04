@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="theme-color" content="#ef8d2f" />
+  <title>Jump and Groove V3</title>
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main id="app" class="app" aria-label="Jump and Groove game">
+    <section id="intro" class="intro">
+      <div class="intro-card">
+        <div class="mini-logo">JUMP & GROOVE</div>
+        <h1>Jump and Groove</h1>
+        <p>Dreh dein iPhone quer. Tippe hier einmal, danach springt das Känguru bei jedem Tap.</p>
+        <p class="small">Wenn das Wort <b>JUMP</b> erscheint: sofort tippen und über das Hindernis springen.</p>
+        <button id="startBtn" class="primary">Tap to start</button>
+      </div>
+    </section>
+
+    <section class="hud">
+      <div><b>JUMP & GROOVE</b><span id="stateText"> bereit</span></div>
+      <div class="pill">Score <span id="score">0</span></div>
+      <div class="pill">Combo <span id="combo">0</span></div>
+    </section>
+
+    <section id="gameStage" class="stage">
+      <div class="sky-glow"></div>
+      <div class="sun"></div>
+      <div class="cloud c1"></div>
+      <div class="cloud c2"></div>
+      <div class="uluru"></div>
+      <div class="dune d1"></div>
+      <div class="dune d2"></div>
+      <div class="ground"></div>
+      <div id="cue" class="cue">JUMP!</div>
+      <div id="kangaroo" class="kangaroo" aria-label="Kangaroo with cap">
+        <div class="cap"></div>
+        <div class="ear e1"></div><div class="ear e2"></div>
+        <div class="head"><div class="eye"></div><div class="snout"></div></div>
+        <div class="body"></div>
+        <div class="tail"></div>
+        <div class="leg l1"></div><div class="leg l2"></div>
+        <div class="arm"></div>
+      </div>
+      <div id="obstacles" class="obstacles"></div>
+      <div id="particles" class="particles"></div>
+    </section>
+
+    <button id="jumpBtn" class="jump-btn" aria-label="Jump">JUMP</button>
+    <audio id="music" src="assets/didgeridoo-rave.mp3" preload="auto" playsinline></audio>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
